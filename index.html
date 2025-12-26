@@ -1,70 +1,47 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>calculator pro</title>
-        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
-        <meta name="keywords" content="calculator,calculator pro,online calculator">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <meta http-equiv="refresh" content="500">
-        <link rel="stylesheet" href="style.css">
-    </head>
-    <body>
-        <form action="" class="calculator" name="clc" >
-<input type="text" name="display" style="width: 89%;
-height: 15%; margin-left: 15px; margin-right: 15px;  margin-top: 20px; font-size: 2.5rem; "><br>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculator Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
-<input class="btn" type="button" value="0" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px; background-color: black; color: white; " onclick="clc.display.value +='0' " >
+<form class="calculator" name="clc">
 
-<input class="btn" type="button" value="1" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px;background-color: black; color: white; "  onclick="clc.display.value +='1'" >
+    <!-- Display -->
+    <input type="text" name="display" class="display" readonly>
 
-<input class="btn" type="button" value="2" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px;background-color: black; color: white; "  onclick="clc.display.value +='2' " >
+    <!-- Row 1 -->
+    <button type="button" class="danger" onclick="clc.display.value=''">C</button>
+    <button type="button" class="danger" onclick="clc.display.value=clc.display.value.slice(0,-1)">⌫</button>
+    <button type="button" class="operator" onclick="clc.display.value+='/'">/</button>
+    <button type="button" class="operator" onclick="clc.display.value+='*'">×</button>
 
-<input class="btn" type="button" value="+" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px;background-color: black; color: white; "  onclick="clc.display.value +='+' " >
+    <!-- Row 2 -->
+    <button type="button" onclick="clc.display.value+='7'">7</button>
+    <button type="button" onclick="clc.display.value+='8'">8</button>
+    <button type="button" onclick="clc.display.value+='9'">9</button>
+    <button type="button" class="operator" onclick="clc.display.value+='-'">-</button>
 
-<input class="btn" type="button" style=" margin-top: 20px; font-size: 3rem; width: 18%;
-margin-left: 30px;background-color: red; color: black; "  value="⌫" 
-onclick="clc.display.value = clc.display.value.slice(0, -1)"><br>
+    <!-- Row 3 -->
+    <button type="button" onclick="clc.display.value+='4'">4</button>
+    <button type="button" onclick="clc.display.value+='5'">5</button>
+    <button type="button" onclick="clc.display.value+='6'">6</button>
+    <button type="button" class="operator" onclick="clc.display.value+='+'">+</button>
 
-<input class="btn" type="button" value="3" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px;background-color: black; color: white; "  onclick="clc.display.value +='3' " >
+    <!-- Row 4 -->
+    <button type="button" onclick="clc.display.value+='1'">1</button>
+    <button type="button" onclick="clc.display.value+='2'">2</button>
+    <button type="button" onclick="clc.display.value+='3'">3</button>
+    <button type="button" class="equals" onclick="clc.display.value=eval(clc.display.value)">=</button>
 
-<input class="btn" type="button" value="4" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px;background-color: black; color: white; "   onclick="clc.display.value +='4' " >
+    <!-- Row 5 -->
+    <button type="button" class="wide" onclick="clc.display.value+='0'">0</button>
+    <button type="button" onclick="clc.display.value+='.'">.</button>
 
-<input class="btn" type="button" value="5" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px;background-color: black; color: white; "  onclick="clc.display.value +='5' " >
+</form>
 
-<input class="btn" type="button" value="-" style=" margin-top: 20px; font-size: 3rem; width: 30%;
-margin-left: 55px;background-color: black; color: white; "  onclick="clc.display.value +='-' " ><br>
-
-<input class="btn" type="button" value="6" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px; background-color: black; color: white; "  onclick="clc.display.value +='6' " >
-
-<input class="btn" type="button" value="7" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px; background-color: black; color: white;"  onclick="clc.display.value +='7' " >
-
-<input class="btn" type="button" value="8" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px; background-color: black; color: white; "  onclick="clc.display.value +='8' " >
-
-<input class="btn" type="button" value="X" style=" margin-top: 20px; font-size: 3rem; width: 30%;
-margin-left: 55px; background-color: black; color: white; "  onclick="clc.display.value +='*' " ><br>
-
-<input class="btn" type="button" value="9" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px; background-color: black; color: white; "  onclick="clc.display.value +='9' " >
-
-<input class="btn" type="button" value="C" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px; background-color: red; "  onclick="clc.display.value = '' " >
-
-<input class="btn" type="button" value="/" style=" margin-top: 20px; font-size: 3rem; width: 10%;
-margin-left: 30px; background-color: black; color: white; "  onclick="clc.display.value +='/' " >
-
-<input class="btn" type="button" value="=" style=" margin-top: 20px; font-size: 3rem; width: 30%;
-margin-left: 55px; background-color: black; color: white; "  onclick="clc.display.value =eval(clc.display.value)" ><br>
-
-        </form>
-    </body>
+</body>
 </html>
